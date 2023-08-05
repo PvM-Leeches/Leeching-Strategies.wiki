@@ -12,7 +12,7 @@ When the customer creates a ticket and selects a service, a message will appear 
 
 The order will follow this format:
 
-![Screenshot_from_2022-07-01_10-46-12](uploads/25dece9874558202e2d50ecd68135520/Screenshot_from_2022-07-01_10-46-12.png)
+![image](https://github.com/PvM-Leeches/Leeching-Strategies/assets/62225953/f7088bd6-56b4-43c2-997d-13632ccbe2ab)
 
 - **1st part** the ticket channel, in this case: `#deleted-channel`.
 - **2nd part** is the service they require, in this case: `Kalphite King Defender Hunt`.
